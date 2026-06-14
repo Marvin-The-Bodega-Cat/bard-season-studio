@@ -14,6 +14,8 @@ Target voice:
 - slow-to-moderate pace
 - campfire, not trailer voice
 
+The current Bard voice id is `29aLP4NwY8kDoV1IOZXi`.
+
 Recommended ElevenLabs settings:
 
 ```json

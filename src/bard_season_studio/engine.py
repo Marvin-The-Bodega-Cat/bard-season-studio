@@ -12,7 +12,7 @@ BARD_VOICE = {
         "weary but intimate",
         "dry precision",
     ],
-    "fallback_voice_id": "xTJZGk1pM8cWu7HMnf9y",
+    "fallback_voice_id": "29aLP4NwY8kDoV1IOZXi",
     "model_id": "eleven_multilingual_v2",
     "voice_settings": {
         "stability": 0.47,
