@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BardMediaPackage",
+  "type": "object",
+  "required": ["season_id", "title", "episodes", "shorts", "scenes", "voice", "assembly"],
+  "properties": {
+    "season_id": {"type": "string"},
+    "title": {"type": "string"},
+    "episodes": {"type": "array"},
+    "shorts": {"type": "array"},
+    "scenes": {"type": "array"},
+    "voice": {"type": "object"},
+    "assembly": {"type": "object"}
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "season_id": "season-01",
+  "title": "The Summoning",
+  "episodes": [
+    {
+      "title": "The Summoning: A Bard Report",
+      "logline": "A season where Guild Master appeared to lead, but the real story was the self becoming public enough to be tested.",
+      "target_duration_sec": 240,
+      "scenes": [
+        "opening-campfire",
+        "source-receipt",
+        "event-01",
+        "event-02",
+        "event-03",
+        "event-04",
+        "lesson",
+        "decision-point",
+        "cliffhanger"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The Summoning: Not Broadcast, Reaching",
+      "hook": "This was not a broadcasting season.",
+      "body": "The archive was reply-heavy. The player was not declaring from a throne; he was reaching into rooms, trying to find who could hear the same signal.",
+      "turn": "The story was not proof yet. It was a summons.",
+      "cta": "Watch the full Bard report, then ask what game should be played next.",
+      "target_duration_sec": 45,
+      "aspect_ratio": "9:16"
+    },
+    {
+      "title": "A Like Is Not A Receipt",
+      "hook": "The Paladin scored high. That was almost a lie.",
+      "body": "Engagement is observed response, not proof. The Bard keeps the transformation; the Paladin demands stronger receipts.",
+      "turn": "A story can begin with response, but it cannot end there.",
+      "cta": "Run the next season through the council.",
+      "target_duration_sec": 38,
+      "aspect_ratio": "9:16"
+    },
+    {
+      "title": "The Cliffhanger: The Guild Experiment",
+      "hook": "Finding your people is not the win condition.",
+      "body": "The first season ends with a harder question: Can you build something with them before the story eats the work?",
+      "turn": "The story threatens to eat the work. The Builder notices too late, as usual.",
+      "cta": "Enter the next season.",
+      "target_duration_sec": 35,
+      "aspect_ratio": "9:16"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "opening-campfire",
+      "title": "Opening: The Summoning",
+      "narration": "This season was called The Summoning. Not because the answer had arrived, but because the signal finally became too loud to keep private.",
+      "visual_prompt": "Dark campfire, nine empty chairs, archival text fragments drifting like sparks.",
+      "target_duration_sec": 22,
+      "source_refs": [
+        "season.title"
+      ]
+    },
+    {
+      "scene_id": "source-receipt",
+      "title": "The receipts",
+      "narration": "The archive gave us 2,633 observations, and 70.9% of them were replies. This was not broadcast. It was reaching.",
+      "visual_prompt": "Minimal receipt card: observation count, reply share, no raw private text.",
+      "target_duration_sec": 24,
+      "source_refs": [
+        "source_metadata.observation_count",
+        "source_metadata.reply_share"
+      ]
+    },
+    {
+      "scene_id": "event-01",
+      "title": "Left job to launch startup",
+      "narration": "Then came the inciting incident: left job to launch startup. The Bard reads this as becoming, not branding. A private state stepped into public weather.",
+      "visual_prompt": "Scene card for left job to launch startup; monochrome archive fragments, cyan accent line, slow zoom.",
+      "target_duration_sec": 28,
+      "source_refs": [
+        "key_events[0]"
+      ]
+    },
+    {
+      "scene_id": "event-02",
+      "title": "Replied heavily into public conversations",
+      "narration": "Then came the pattern: replied heavily into public conversations. The Bard reads this as becoming, not branding. A private state stepped into public weather.",
+      "visual_prompt": "Scene card for replied heavily into public conversations; monochrome archive fragments, cyan accent line, slow zoom.",
+      "target_duration_sec": 28,
+      "source_refs": [
+        "key_events[1]"
+      ]
+    },
+    {
+      "scene_id": "event-03",
+      "title": "Pitched private-sector ubi and system theories",
+      "narration": "Then came the artifact seed: pitched private-sector UBI and system theories. The Bard reads this as becoming, not branding. A private state stepped into public weather.",
+      "visual_prompt": "Scene card for pitched private-sector UBI and system theories; monochrome archive fragments, cyan accent line, slow zoom.",
+      "target_duration_sec": 28,
+      "source_refs": [
+        "key_events[2]"
+      ]
+    },
+    {
+      "scene_id": "event-04",
+      "title": "Used personal story as proof of commitment",
+      "narration": "Then came the state change: used personal story as proof of commitment. The Bard reads this as becoming, not branding. A private state stepped into public weather.",
+      "visual_prompt": "Scene card for used personal story as proof of commitment; monochrome archive fragments, cyan accent line, slow zoom.",
+      "target_duration_sec": 28,
+      "source_refs": [
+        "key_events[3]"
+      ]
+    },
+    {
+      "scene_id": "lesson",
+      "title": "The lesson",
+      "narration": "The lesson was simple, which is not the same as easy. Identity becomes real when it creates obligations in public. A quest cannot be carried alone, but gathering people is not progress by itself. Do not mistake response for proof.",
+      "visual_prompt": "Three lesson cards appearing one by one, each with a small receipt marker.",
+      "target_duration_sec": 32,
+      "source_refs": [
+        "lessons"
+      ]
+    },
+    {
+      "scene_id": "decision-point",
+      "title": "Decision point",
+      "narration": "The decision point was this: Gather the people, but force the gathering to produce an artifact. The Guild Master thought it was leading. The Bard knew the character had not finished changing.",
+      "visual_prompt": "Forked path, one route labeled people, one route labeled artifact, both entering fog.",
+      "target_duration_sec": 30,
+      "source_refs": [
+        "decision_point",
+        "dominant_archetypes"
+      ]
+    },
+    {
+      "scene_id": "cliffhanger",
+      "title": "Next: The Guild Experiment",
+      "narration": "And then the cliffhanger arrived: Can you build something with them before the story eats the work?",
+      "visual_prompt": "Campfire embers fade into a workshop table; title card for next season.",
+      "target_duration_sec": 20,
+      "source_refs": [
+        "cliffhanger",
+        "next_season"
+      ]
+    }
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_name": "Bard / weary campfire narrator",
+    "recommended_voice_search": [
+      "low register",
+      "warm narrator",
+      "documentary storyteller",
+      "weary but intimate",
+      "dry precision"
+    ],
+    "fallback_voice_id": "xTJZGk1pM8cWu7HMnf9y",
+    "model_id": "eleven_multilingual_v2",
+    "voice_settings": {
+      "stability": 0.47,
+      "similarity_boost": 0.76,
+      "style": 0.28,
+      "use_speaker_boost": true
+    },
+    "dry_run": true,
+    "endpoint_template": "https://api.elevenlabs.io/v1/text-to-speech/{voice_id}",
+    "payloads": [
+      {
+        "model_id": "eleven_multilingual_v2",
+        "text": "This season was called The Summoning. Not because the answer had arrived, but because the signal finally became too loud to keep private.",
+        "voice_settings": {
+          "stability": 0.47,
+          "similarity_boost": 0.76,
+          "style": 0.28,
+          "use_speaker_boost": true
+        }
+      },
+      {
+        "model_id": "eleven_multilingual_v2",
+        "text": "The archive gave us 2,633 observations, and 70.9% of them were replies. This was not broadcast. It was reaching.",
+        "voice_settings": {
+          "stability": 0.47,
+          "similarity_boost": 0.76,
+          "style": 0.28,
+          "use_speaker_boost": true
+        }
+      },
+      {
+        "model_id": "eleven_multilingual_v2",
+        "text": "Then came the inciting incident: left job to launch startup. The Bard reads this as becoming, not branding. A private state stepped into public weather.",
+        "voice_settings": {
+          "stability": 0.47,
+          "similarity_boost": 0.76,
+          "style": 0.28,
+          "use_speaker_boost": true
+        }
+      },
+      {
+        "model_id": "eleven_multilingual_v2",
+        "text": "Then came the pattern: replied heavily into public conversations. The Bard reads this as becoming, not branding. A private state stepped into public weather.",
+        "voice_settings": {
+          "stability": 0.47,
+          "similarity_boost": 0.76,
+          "style": 0.28,
+          "use_speaker_boost": true
+        }
+      },
+      {
+        "model_id": "eleven_multilingual_v2",
+        "text": "Then came the artifact seed: pitched private-sector UBI and system theories. The Bard reads this as becoming, not branding. A private state stepped into public weather.",
+        "voice_settings": {
+          "stability": 0.47,
+          "similarity_boost": 0.76,
+          "style": 0.28,
+          "use_speaker_boost": true
+        }
+      },
+      {
+        "model_id": "eleven_multilingual_v2",
+        "text": "Then came the state change: used personal story as proof of commitment. The Bard reads this as becoming, not branding. A private state stepped into public weather.",
+        "voice_settings": {
+          "stability": 0.47,
+          "similarity_boost": 0.76,
+          "style": 0.28,
+          "use_speaker_boost": true
+        }
+      },
+      {
+        "model_id": "eleven_multilingual_v2",
+        "text": "The lesson was simple, which is not the same as easy. Identity becomes real when it creates obligations in public. A quest cannot be carried alone, but gathering people is not progress by itself. Do not mistake response for proof.",
+        "voice_settings": {
+          "stability": 0.47,
+          "similarity_boost": 0.76,
+          "style": 0.28,
+          "use_speaker_boost": true
+        }
+      },
+      {
+        "model_id": "eleven_multilingual_v2",
+        "text": "The decision point was this: Gather the people, but force the gathering to produce an artifact. The Guild Master thought it was leading. The Bard knew the character had not finished changing.",
+        "voice_settings": {
+          "stability": 0.47,
+          "similarity_boost": 0.76,
+          "style": 0.28,
+          "use_speaker_boost": true
+        }
+      },
+      {
+        "model_id": "eleven_multilingual_v2",
+        "text": "And then the cliffhanger arrived: Can you build something with them before the story eats the work?",
+        "voice_settings": {
+          "stability": 0.47,
+          "similarity_boost": 0.76,
+          "style": 0.28,
+          "use_speaker_boost": true
+        }
+      }
+    ],
+    "notes": [
+      "Use xi-api-key header only; do not combine with Authorization.",
+      "Select or clone a low, warm, weary narrator voice in ElevenLabs; fallback voice id is configurable.",
+      "Generate one audio file per scene for easier timing and edits."
+    ]
+  },
+  "assembly": {
+    "renderer": "ffmpeg",
+    "target_episode": {
+      "resolution": "1920x1080",
+      "fps": 30,
+      "audio": "aac 192k"
+    },
+    "target_short": {
+      "resolution": "1080x1920",
+      "fps": 30,
+      "audio": "aac 192k"
+    },
+    "segments": [
+      {
+        "scene_id": "opening-campfire",
+        "visual_asset": "media/season-01/opening-campfire.mp4",
+        "voiceover_asset": "media/season-01/voice/opening-campfire.mp3",
+        "duration_sec": 22,
+        "ffmpeg_pattern": "loop_or_trim_visual_to_voiceover_then_concat"
+      },
+      {
+        "scene_id": "source-receipt",
+        "visual_asset": "media/season-01/source-receipt.mp4",
+        "voiceover_asset": "media/season-01/voice/source-receipt.mp3",
+        "duration_sec": 24,
+        "ffmpeg_pattern": "loop_or_trim_visual_to_voiceover_then_concat"
+      },
+      {
+        "scene_id": "event-01",
+        "visual_asset": "media/season-01/event-01.mp4",
+        "voiceover_asset": "media/season-01/voice/event-01.mp3",
+        "duration_sec": 28,
+        "ffmpeg_pattern": "loop_or_trim_visual_to_voiceover_then_concat"
+      },
+      {
+        "scene_id": "event-02",
+        "visual_asset": "media/season-01/event-02.mp4",
+        "voiceover_asset": "media/season-01/voice/event-02.mp3",
+        "duration_sec": 28,
+        "ffmpeg_pattern": "loop_or_trim_visual_to_voiceover_then_concat"
+      },
+      {
+        "scene_id": "event-03",
+        "visual_asset": "media/season-01/event-03.mp4",
+        "voiceover_asset": "media/season-01/voice/event-03.mp3",
+        "duration_sec": 28,
+        "ffmpeg_pattern": "loop_or_trim_visual_to_voiceover_then_concat"
+      },
+      {
+        "scene_id": "event-04",
+        "visual_asset": "media/season-01/event-04.mp4",
+        "voiceover_asset": "media/season-01/voice/event-04.mp3",
+        "duration_sec": 28,
+        "ffmpeg_pattern": "loop_or_trim_visual_to_voiceover_then_concat"
+      },
+      {
+        "scene_id": "lesson",
+        "visual_asset": "media/season-01/lesson.mp4",
+        "voiceover_asset": "media/season-01/voice/lesson.mp3",
+        "duration_sec": 32,
+        "ffmpeg_pattern": "loop_or_trim_visual_to_voiceover_then_concat"
+      },
+      {
+        "scene_id": "decision-point",
+        "visual_asset": "media/season-01/decision-point.mp4",
+        "voiceover_asset": "media/season-01/voice/decision-point.mp3",
+        "duration_sec": 30,
+        "ffmpeg_pattern": "loop_or_trim_visual_to_voiceover_then_concat"
+      },
+      {
+        "scene_id": "cliffhanger",
+        "visual_asset": "media/season-01/cliffhanger.mp4",
+        "voiceover_asset": "media/season-01/voice/cliffhanger.mp3",
+        "duration_sec": 20,
+        "ffmpeg_pattern": "loop_or_trim_visual_to_voiceover_then_concat"
+      }
+    ],
+    "concat_list": "outputs/season-01/concat_list.txt",
+    "final_episode": "outputs/season-01/season-01-bard-report.mp4",
+    "commands": [
+      "ffmpeg -y -stream_loop -1 -i VISUAL -i VOICE -vf scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:black -c:v libx264 -preset fast -crf 18 -c:a aac -b:a 192k -shortest SEGMENT",
+      "ffmpeg -y -f concat -safe 0 -i concat_list.txt -c:v libx264 -preset medium -crf 20 -c:a aac -b:a 192k -pix_fmt yuv420p -movflags +faststart FINAL"
+    ]
+  }
+}

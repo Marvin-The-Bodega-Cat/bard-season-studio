@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SeasonData",
+  "type": "object",
+  "required": ["season_id", "title", "key_events", "lessons", "decision_point", "cliffhanger"],
+  "properties": {
+    "season_id": {"type": "string"},
+    "title": {"type": "string"},
+    "window": {"type": "object"},
+    "dominant_archetypes": {"type": "object"},
+    "source_metadata": {"type": "object"},
+    "key_events": {"type": "array", "items": {"type": "object"}},
+    "lessons": {"type": "array", "items": {"type": "string"}},
+    "decision_point": {"type": "string"},
+    "cliffhanger": {"type": "string"},
+    "next_season": {"type": "string"}
+  }
+}

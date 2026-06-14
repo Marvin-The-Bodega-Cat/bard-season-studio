@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bard-season-studio"
+version = "0.1.0"
+description = "Turn season data into Bard-narrated episodes, shorts, scenes, voice payloads, and assembly plans."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+bard-studio = "bard_season_studio.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

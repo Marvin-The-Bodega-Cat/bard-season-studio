@@ -1,0 +1,27 @@
+{
+  "season_id": "season-01",
+  "title": "The Summoning",
+  "window": {"start": "2020-11-07", "end": "2021-06-30"},
+  "dominant_archetypes": {"Guild Master": 0.74, "Bard": 0.72, "Observer": 0.65},
+  "source_metadata": {
+    "observation_count": 2633,
+    "reply_count": 1868,
+    "original_count": 765,
+    "reply_share": 0.709,
+    "privacy": "aggregate only"
+  },
+  "key_events": [
+    {"label": "left job to launch startup", "role": "inciting_incident", "archetypes": ["Bard", "Builder"]},
+    {"label": "replied heavily into public conversations", "role": "pattern", "archetypes": ["Guild Master", "Explorer"]},
+    {"label": "pitched private-sector UBI and system theories", "role": "artifact_seed", "archetypes": ["Theorist", "Wizard"]},
+    {"label": "used personal story as proof of commitment", "role": "state_change", "archetypes": ["Bard", "Paladin"]}
+  ],
+  "lessons": [
+    "Identity becomes real when it creates obligations in public.",
+    "A quest cannot be carried alone, but gathering people is not progress by itself.",
+    "Do not mistake response for proof."
+  ],
+  "decision_point": "Gather the people, but force the gathering to produce an artifact.",
+  "cliffhanger": "Can you build something with them before the story eats the work?",
+  "next_season": "The Guild Experiment"
+}
