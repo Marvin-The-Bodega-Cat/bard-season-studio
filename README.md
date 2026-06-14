@@ -11,6 +11,7 @@ It takes season data and produces:
 - ElevenLabs voice payloads
 - ffmpeg assembly plans
 - Time War campaign slates with hook, audience, desired action, source receipt, field location, future tease, and falsifier
+- 12-week Time War video schedules: 84 daily short frame tests + 12 weekly longform metadata plans
 
 The Bard is not just a narrator. The Bard tracks transformation: who the player was, what changed, what wound was exposed, and what cliffhanger pulls the next season forward.
 
@@ -33,6 +34,9 @@ The first campaign frame is `Dispatches From the Time War`.
 - `docs/time-war-narrative-engine.md` — strategy and operating rules for shorts.
 - `schemas/time_war_short_slate.schema.json` — machine-readable slate schema.
 - `examples/time_war_short_slate.json` — first six-short campaign slate.
+- `docs/time-war-12-week-schedule.md` — operating rules for the 12-week daily/weekly video loop.
+- `schemas/time_war_12_week_schedule.schema.json` — machine-readable 84-short/12-longform schedule schema.
+- `examples/time_war_12_week_schedule.json` — planned metadata for 84 daily frame tests and 12 weekly longform videos.
 
 Every Time War short must have:
 

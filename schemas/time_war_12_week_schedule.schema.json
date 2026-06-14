@@ -1,0 +1,271 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bard-season-studio:time-war-12-week-schedule",
+  "title": "Time War 12 Week Video Schedule",
+  "type": "object",
+  "required": [
+    "campaign",
+    "operating_loop",
+    "longforms",
+    "shorts"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "campaign": {
+      "type": "object",
+      "required": [
+        "id",
+        "parent_campaign",
+        "start_date",
+        "end_date",
+        "timezone",
+        "shorts_count",
+        "longform_count",
+        "signup_url_placeholder",
+        "channel_placeholder"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "parent_campaign": {
+          "type": "string"
+        },
+        "start_date": {
+          "type": "string"
+        },
+        "end_date": {
+          "type": "string"
+        },
+        "timezone": {
+          "type": "string"
+        },
+        "signup_url_placeholder": {
+          "type": "string"
+        },
+        "channel_placeholder": {
+          "type": "string"
+        },
+        "shorts_count": {
+          "type": "integer",
+          "const": 84
+        },
+        "longform_count": {
+          "type": "integer",
+          "const": 12
+        }
+      }
+    },
+    "operating_loop": {
+      "type": "object",
+      "required": [
+        "daily",
+        "weekly",
+        "bounties",
+        "public_action_guardrail"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "daily": {
+          "type": "string"
+        },
+        "weekly": {
+          "type": "string"
+        },
+        "bounties": {
+          "type": "string"
+        },
+        "public_action_guardrail": {
+          "type": "string"
+        }
+      }
+    },
+    "longforms": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "week",
+          "publish_date",
+          "status",
+          "title",
+          "theme",
+          "thesis",
+          "source_inputs",
+          "generation_rule",
+          "outline",
+          "success_metric",
+          "bounty_prompt",
+          "bounty_currency",
+          "payment_guardrail"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "week": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 12
+          },
+          "publish_date": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "planned_metadata_only",
+              "generated",
+              "published",
+              "cancelled"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "theme": {
+            "type": "string"
+          },
+          "thesis": {
+            "type": "string"
+          },
+          "source_inputs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "generation_rule": {
+            "type": "string"
+          },
+          "outline": {
+            "type": "array",
+            "minItems": 3,
+            "items": {
+              "type": "string"
+            }
+          },
+          "success_metric": {
+            "type": "string"
+          },
+          "bounty_prompt": {
+            "type": "string"
+          },
+          "bounty_currency": {
+            "const": "$MARVIN"
+          },
+          "payment_guardrail": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "shorts": {
+      "type": "array",
+      "minItems": 84,
+      "maxItems": 84,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "week",
+          "day_of_week",
+          "publish_date",
+          "status",
+          "kind",
+          "weekly_theme",
+          "frame",
+          "title",
+          "hook_seed",
+          "target_audience",
+          "desired_action",
+          "cta_line",
+          "field_location",
+          "source_receipt_policy",
+          "generation_rule",
+          "test_hypothesis",
+          "falsifier",
+          "outcome_fields_required"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "week": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 12
+          },
+          "day_of_week": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 7
+          },
+          "publish_date": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "planned_metadata_only",
+              "generated",
+              "scheduled",
+              "published",
+              "cancelled"
+            ]
+          },
+          "kind": {
+            "const": "daily_short_frame_test"
+          },
+          "weekly_theme": {
+            "type": "string"
+          },
+          "frame": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "hook_seed": {
+            "type": "string"
+          },
+          "target_audience": {
+            "type": "string"
+          },
+          "desired_action": {
+            "type": "string"
+          },
+          "cta_line": {
+            "type": "string"
+          },
+          "field_location": {
+            "type": "string"
+          },
+          "source_receipt_policy": {
+            "type": "string"
+          },
+          "generation_rule": {
+            "type": "string"
+          },
+          "test_hypothesis": {
+            "type": "string"
+          },
+          "falsifier": {
+            "type": "string"
+          },
+          "outcome_fields_required": {
+            "type": "array",
+            "minItems": 5,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

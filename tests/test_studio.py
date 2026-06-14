@@ -84,3 +84,36 @@ def test_time_war_short_slate_has_required_campaign_contract():
         assert short["distribution_hypothesis"]
         assert short["falsifier"]
         assert len(short["season_roles"]) <= 3
+
+
+def test_time_war_12_week_schedule_is_generation_ready_not_video_locked():
+    root = Path(__file__).resolve().parents[1]
+    schedule = json.loads((root / "examples" / "time_war_12_week_schedule.json").read_text())
+    schema = json.loads((root / "schemas" / "time_war_12_week_schedule.schema.json").read_text())
+
+    assert schema["properties"]["shorts"]["minItems"] == 84
+    assert schedule["campaign"]["shorts_count"] == 84
+    assert schedule["campaign"]["longform_count"] == 12
+    assert len(schedule["shorts"]) == 84
+    assert len(schedule["longforms"]) == 12
+    assert "explicit approval" in schedule["operating_loop"]["public_action_guardrail"]
+
+    dates = [short["publish_date"] for short in schedule["shorts"]]
+    assert dates == sorted(dates)
+    assert len(set(dates)) == 84
+
+    for short in schedule["shorts"]:
+        assert short["status"] == "planned_metadata_only"
+        assert short["kind"] == "daily_short_frame_test"
+        assert "ride the time machine" in short["desired_action"]
+        assert "{{TIME_MACHINE_SIGNUP_URL}}" in short["cta_line"]
+        assert "Generate actual script/video on publish day" in short["generation_rule"]
+        assert "falsifier" in short
+        assert "signups_24h" in short["outcome_fields_required"]
+        assert "p_plus_replies" in short["outcome_fields_required"]
+
+    for longform in schedule["longforms"]:
+        assert longform["status"] == "planned_metadata_only"
+        assert longform["bounty_currency"] == "$MARVIN"
+        assert "No automatic token transfer" in longform["payment_guardrail"]
+        assert "daily_short_outcomes_for_week" in longform["source_inputs"]
