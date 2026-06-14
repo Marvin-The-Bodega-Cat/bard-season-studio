@@ -1,0 +1,187 @@
+{
+  "campaign": {
+    "id": "dispatches-from-the-time-war",
+    "title": "Dispatches From the Time War",
+    "premise": "The Bard reports from scattered locations in the Time War, using season data as evidence and future visions as recruitment hooks.",
+    "signup_url_placeholder": "{{TIME_MACHINE_SIGNUP_URL}}"
+  },
+  "desired_action": {
+    "primary": "Visit the website and sign up to ride the time machine as part of the Time War.",
+    "cta_template": "Ride the time machine. Sign up at {{TIME_MACHINE_SIGNUP_URL}}."
+  },
+  "audience": {
+    "p_plus": [
+      "High-agency founder-operators with public artifacts, receipts, or weird career arcs.",
+      "AI-native builders who understand memory, narrative, and distribution as infrastructure.",
+      "Researchers, writers, and operators who want their archive turned into a strategic time machine.",
+      "People with enough agency to join a strange experiment before it is socially safe."
+    ],
+    "p_minus": [
+      "Generic AI hype accounts.",
+      "Passive lore consumers who will not sign up.",
+      "Apocalypse-aesthetic tourists.",
+      "Token/price/pump audiences.",
+      "Therapy-language consumers without operational receipts."
+    ],
+    "observable_p_plus_proxies": [
+      "Website signup.",
+      "Reply or DM asking what archive data to bring.",
+      "Self-description as founder, builder, writer, researcher, operator, or protocol/community builder.",
+      "Shares a personal archive/story as candidate material.",
+      "Uses language from the short to describe their own season."
+    ]
+  },
+  "shorts": [
+    {
+      "id": "tw-001-not-broadcast-reaching",
+      "title": "Not Broadcast. Reaching.",
+      "hook": "This was not a broadcasting season. Seventy percent of it was replies.",
+      "target_audience": "Founder-operators who have been mistaking their archive of reaching, replying, and searching for a lack of strategy.",
+      "field_location": "The Empty Reply Hall",
+      "source_receipt": "Season 1 contains 2,633 observations; 1,868 were replies, a 70.9% reply share.",
+      "season_roles": [
+        {
+          "season": "Season 1: The Summoning",
+          "role": "origin",
+          "use": "Shows that the first season was social seeking and recruitment, not broadcast authority."
+        },
+        {
+          "season": "Season 2: The Guild Experiment",
+          "role": "omen",
+          "use": "Teases the season after finding your people: building with them."
+        }
+      ],
+      "time_war_reveal": "The first battle is not attention. It is whether the right people recognize the signal before the timeline closes.",
+      "future_tease": "The next season asks whether the summoned people can actually build together.",
+      "desired_action": "Visit the website and sign up to ride the time machine as part of the Time War.",
+      "cta_line": "Ride the time machine. Sign up at {{TIME_MACHINE_SIGNUP_URL}}.",
+      "distribution_hypothesis": "Founder-builders with messy public archives will self-recognize in the reply ratio and ask how their own archive would be read.",
+      "falsifier": "If responses are mostly generic compliments or AI-content praise with no archive/self-recognition language, the hook attracted the wrong audience."
+    },
+    {
+      "id": "tw-002-archive-already-time-machine",
+      "title": "Your Archive Is Already a Time Machine",
+      "hook": "Your tweets are not content. They are a black box recorder from a previous version of you.",
+      "target_audience": "AI-native builders with years of tweets, notes, launch posts, and abandoned projects who suspect there is a hidden pattern.",
+      "field_location": "The Archive Engine Room",
+      "source_receipt": "The first season was derived from labeled tweet-season data, then turned into Council observations, a Bard report, and a metadata view.",
+      "season_roles": [
+        {
+          "season": "Season 1: The Summoning",
+          "role": "origin",
+          "use": "Demonstrates that a public archive can reveal a season pattern."
+        },
+        {
+          "season": "Future rider season",
+          "role": "omen",
+          "use": "Invites the viewer to imagine their own archive being read as a time machine."
+        }
+      ],
+      "time_war_reveal": "Whoever can read archives can recruit futures earlier than people who only react to the present.",
+      "future_tease": "The Bard may report from the viewer's own timeline next.",
+      "desired_action": "Visit the website and sign up to ride the time machine as part of the Time War.",
+      "cta_line": "Bring your archive. The Time War needs receipts. Sign up at {{TIME_MACHINE_SIGNUP_URL}}.",
+      "distribution_hypothesis": "Builders with rich personal archives will click or ask what data formats qualify.",
+      "falsifier": "If viewers ask only about the AI tooling and not their own archive, the frame is too technical and not personal enough."
+    },
+    {
+      "id": "tw-003-futures-need-witnesses",
+      "title": "Your Future Needs Witnesses",
+      "hook": "A future without witnesses is just a private hallucination with better lighting.",
+      "target_audience": "Founders and researchers trying to recruit collaborators into an unfashionable thesis before the market agrees.",
+      "field_location": "The War Room Outside Time",
+      "source_receipt": "Season 1's corrected winner was Guild Master: the true game was gathering people, not proving the theory.",
+      "season_roles": [
+        {
+          "season": "Season 1: The Summoning",
+          "role": "origin",
+          "use": "Shows the recruitment signal before the group exists."
+        },
+        {
+          "season": "Season 2: The Guild Experiment",
+          "role": "mutation",
+          "use": "Shows the shift from finding people to building with them."
+        }
+      ],
+      "time_war_reveal": "The Time War is fought by recruiting enough witnesses, collaborators, and artifacts for a future to become socially real.",
+      "future_tease": "The Guild Experiment tests whether the summoned people can survive contact with work.",
+      "desired_action": "Visit the website and sign up to ride the time machine as part of the Time War.",
+      "cta_line": "The future does not recruit itself. Ride the time machine at {{TIME_MACHINE_SIGNUP_URL}}.",
+      "distribution_hypothesis": "Founder-operators will quote or save the witness/private hallucination line if it names their current bottleneck.",
+      "falsifier": "If the line spreads among generic motivation accounts but produces no signups or founder replies, it is too aphoristic."
+    },
+    {
+      "id": "tw-004-like-is-not-a-receipt",
+      "title": "A Like Is Not a Receipt",
+      "hook": "The machine tried to crown Paladin. It was wrong.",
+      "target_audience": "Skeptical AI builders and operators who distrust narrative systems unless they expose their own errors.",
+      "field_location": "The Archive Engine Room",
+      "source_receipt": "The first Council run over-scored Paladin because engagement metrics were mapped as weak receipts; the corrected read downweighted likes and retweets.",
+      "season_roles": [
+        {
+          "season": "Season 1: The Summoning",
+          "role": "warning",
+          "use": "Shows that weak engagement receipts can distort the interpretation."
+        }
+      ],
+      "time_war_reveal": "The wrong receipt can send an entire timeline toward applause instead of proof.",
+      "future_tease": "Future seasons must separate popularity, proof, and prediction before the Bard is allowed to sound wise.",
+      "desired_action": "Visit the website and sign up to ride the time machine as part of the Time War.",
+      "cta_line": "If you want receipts, not vibes, sign up at {{TIME_MACHINE_SIGNUP_URL}}.",
+      "distribution_hypothesis": "Skeptical builders will trust the system more when it publicly names an interpretive error.",
+      "falsifier": "If comments focus on the Bard persona and ignore the error-correction mechanism, the short is too theatrical and not epistemic enough."
+    },
+    {
+      "id": "tw-005-bard-reports-from-2031",
+      "title": "The Bard Reports From 2031",
+      "hook": "I am reporting from a future where your project became a museum exhibit instead of a movement.",
+      "target_audience": "Builders with unfinished or under-distributed projects who fear their work will become an artifact instead of an operating force.",
+      "field_location": "The Museum of Failed Futures",
+      "source_receipt": "Season 1 ended with a cliffhanger: can you build something with the summoned people before the story eats the work?",
+      "season_roles": [
+        {
+          "season": "Season 1: The Summoning",
+          "role": "origin",
+          "use": "Provides the wound: story can consume work."
+        },
+        {
+          "season": "Future failed timeline",
+          "role": "warning",
+          "use": "Shows what happens if the project remains only narrative."
+        }
+      ],
+      "time_war_reveal": "Some futures fail because nobody opposed them; others fail because everyone admired them and nobody built the next artifact.",
+      "future_tease": "The next dispatch returns to the Guild Experiment: the season where admiration has to become labor.",
+      "desired_action": "Visit the website and sign up to ride the time machine as part of the Time War.",
+      "cta_line": "Ride the time machine before your project becomes an exhibit. Sign up at {{TIME_MACHINE_SIGNUP_URL}}.",
+      "distribution_hypothesis": "Operators with stalled projects will feel accused rather than entertained and click through to understand the diagnostic.",
+      "falsifier": "If the short draws only dystopian aesthetic comments, the field location overpowered the recruitment job."
+    },
+    {
+      "id": "tw-006-season-after-finding-your-people",
+      "title": "The Season After Finding Your People",
+      "hook": "Finding your people is not the win condition. It is the tutorial level.",
+      "target_audience": "Community builders, founders, and research leads who have gathered smart people but have not converted them into shared artifacts.",
+      "field_location": "The Recruitment Desk at the End of the Timeline",
+      "source_receipt": "The Season 1 Council result corrected toward Guild Master and Bard: gather the people, then force the gathering to produce an artifact.",
+      "season_roles": [
+        {
+          "season": "Season 1: The Summoning",
+          "role": "origin",
+          "use": "Names the gathering."
+        },
+        {
+          "season": "Season 2: The Guild Experiment",
+          "role": "omen",
+          "use": "Frames the next problem: can the gathered people build together?"
+        }
+      ],
+      "time_war_reveal": "The Time War rewards groups that turn recognition into artifacts before the energy decays.",
+      "future_tease": "Season 2 begins when the summoned people are asked to work, not just witness.",
+      "desired_action": "Visit the website and sign up to ride the time machine as part of the Time War.",
+      "cta_line": "Want to know what season you are in? Sign up at {{TIME_MACHINE_SIGNUP_URL}}.",
+      "distribution_hypothesis": "Community/product founders will share this if it names the gap between audience and operating guild.",
+      "falsifier": "If responses celebrate community but do not mention artifacts, the short softened the hard edge too much."
+    }
+  ]
+}

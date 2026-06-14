@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Marvin-The-Bodega-Cat/bard-season-studio/schemas/time_war_short_slate.schema.json",
+  "title": "Time War Short Slate",
+  "type": "object",
+  "required": ["campaign", "desired_action", "audience", "shorts"],
+  "additionalProperties": false,
+  "properties": {
+    "campaign": {
+      "type": "object",
+      "required": ["id", "title", "premise", "signup_url_placeholder"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string"},
+        "title": {"type": "string"},
+        "premise": {"type": "string"},
+        "signup_url_placeholder": {"type": "string"}
+      }
+    },
+    "desired_action": {
+      "type": "object",
+      "required": ["primary", "cta_template"],
+      "additionalProperties": false,
+      "properties": {
+        "primary": {"type": "string"},
+        "cta_template": {"type": "string"}
+      }
+    },
+    "audience": {
+      "type": "object",
+      "required": ["p_plus", "p_minus", "observable_p_plus_proxies"],
+      "additionalProperties": false,
+      "properties": {
+        "p_plus": {"type": "array", "items": {"type": "string"}},
+        "p_minus": {"type": "array", "items": {"type": "string"}},
+        "observable_p_plus_proxies": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "shorts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "hook",
+          "target_audience",
+          "field_location",
+          "source_receipt",
+          "season_roles",
+          "time_war_reveal",
+          "future_tease",
+          "desired_action",
+          "cta_line",
+          "distribution_hypothesis",
+          "falsifier"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string"},
+          "title": {"type": "string"},
+          "hook": {"type": "string"},
+          "target_audience": {"type": "string"},
+          "field_location": {"type": "string"},
+          "source_receipt": {"type": "string"},
+          "season_roles": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["season", "role", "use"],
+              "additionalProperties": false,
+              "properties": {
+                "season": {"type": "string"},
+                "role": {"enum": ["origin", "mutation", "proof", "warning", "omen"]},
+                "use": {"type": "string"}
+              }
+            }
+          },
+          "time_war_reveal": {"type": "string"},
+          "future_tease": {"type": "string"},
+          "desired_action": {"type": "string"},
+          "cta_line": {"type": "string"},
+          "distribution_hypothesis": {"type": "string"},
+          "falsifier": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,7 @@
 from bard_season_studio.engine import build_media_package
 from bard_season_studio.models import SeasonData
+import json
+from pathlib import Path
 
 
 def sample_season():
@@ -60,3 +62,25 @@ def test_voice_payloads_are_elevenlabs_ready_without_calling_api():
     assert payloads[0]["model_id"] == "eleven_multilingual_v2"
     assert "voice_settings" in payloads[0]
     assert "text" in payloads[0]
+
+
+def test_time_war_short_slate_has_required_campaign_contract():
+    root = Path(__file__).resolve().parents[1]
+    slate = json.loads((root / "examples" / "time_war_short_slate.json").read_text())
+    schema = json.loads((root / "schemas" / "time_war_short_slate.schema.json").read_text())
+
+    required = set(schema["properties"]["shorts"]["items"]["required"])
+    assert slate["campaign"]["id"] == "dispatches-from-the-time-war"
+    assert "ride the time machine" in slate["desired_action"]["primary"]
+    assert len(slate["shorts"]) >= 6
+
+    for short in slate["shorts"]:
+        assert required <= set(short)
+        assert "{{TIME_MACHINE_SIGNUP_URL}}" in short["cta_line"]
+        assert short["hook"]
+        assert short["target_audience"]
+        assert short["source_receipt"]
+        assert short["field_location"]
+        assert short["distribution_hypothesis"]
+        assert short["falsifier"]
+        assert len(short["season_roles"]) <= 3
